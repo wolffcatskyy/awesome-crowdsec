@@ -91,6 +91,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 - [crowdsec-abuseipdb-blocklist](https://github.com/goremykin/crowdsec-abuseipdb-blocklist) - Imports AbuseIPDB blocklists as CrowdSec decisions.
 - [crowdsec-blocklist-import](https://github.com/wolffcatskyy/crowdsec-blocklist-import) - Imports 120k+ IPs from 36 free threat feeds into CrowdSec decisions.
+- [Krawl](https://github.com/BlessedRebuS/Krawl/tree/main/plugins/crowdsec) - Imports IPs flagged by a Krawl web honeypot as CrowdSec decisions.
 
 ## Docker Stacks & Examples
 
