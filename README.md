@@ -79,6 +79,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Firewall Integrations
 
+- [IA-N Pare-feu](https://github.com/ElectroniSafe/ia-n-pare-feu) - Open-source firewall for small businesses with CrowdSec, Suricata and a web UI.
 - [opnsense-plugin-crowdsec](https://github.com/crowdsecurity/opnsense-plugin-crowdsec) - OPNsense plugin for CrowdSec management via the web UI (archived).
 - [pfSense-pkg-crowdsec](https://github.com/crowdsecurity/pfSense-pkg-crowdsec) - Native pfSense package with dashboard widget and firewall integration.
 
