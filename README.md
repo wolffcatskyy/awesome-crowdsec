@@ -120,6 +120,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Developer Tools
 
+- [crowdsec-troubleshooter](https://github.com/modem7/crowdsec-troubleshooter) - Run-once, unprivileged Docker tool to diagnose CrowdSec and Traefik setups.
 - [cs-log-replay-gui](https://github.com/crowdsecurity/cs-log-replay-gui) - Desktop GUI for replaying log files through CrowdSec scenarios for testing.
 
 ## Integrations
