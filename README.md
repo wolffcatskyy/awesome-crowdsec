@@ -86,6 +86,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 - [crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) - Responsive web interface for browsing alerts, decisions, and machine status.
 - [crowdsec_manager](https://github.com/hhftechnology/crowdsec_manager) - Full-featured management dashboard built with Go and React, with Pangolin integration.
+- [GeoMetrikks](https://github.com/GilbN/geometrikks) - Self-hosted proxy log analyzer and live map for CrowdSec decisions, alerts, and ban management.
 
 ## Blocklist & Threat Intelligence
 
