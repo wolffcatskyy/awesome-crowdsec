@@ -42,10 +42,11 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ### Firewall
 
-- [crowdsec-unifi-bouncer](https://github.com/wolffcatskyy/crowdsec-unifi-bouncer) - Syncs CrowdSec decisions to UniFi firewalls via the UniFi API with Docker support.
+- [crowdsec-unifi-bouncer](https://github.com/wolffcatskyy/crowdsec-unifi-bouncer) - Runs the official cs-firewall-bouncer natively on UniFi OS devices (UDM/UDR/UCG), with reboot/firmware persistence, per-device ipset capacity management, and a sidecar that scores and prioritizes decisions.
 - [cs-firewall-bouncer](https://github.com/crowdsecurity/cs-firewall-bouncer) - Official bouncer supporting iptables, nftables, ipset, and pf on Linux/BSD.
 - [cs-firewall-bouncer-docker](https://github.com/shgew/cs-firewall-bouncer-docker) - Containerized version of the official firewall bouncer for Docker deployments.
 - [cs-mikrotik-bouncer-alt](https://github.com/nvtkaszpir/cs-mikrotik-bouncer-alt) - Community MikroTik RouterOS bouncer using the REST API.
+- [cs-routeros-bouncer](https://github.com/jmrplens/cs-routeros-bouncer) - Native RouterOS API bouncer for MikroTik with auto-managed firewall rules and reconciliation.
 - [cs-windows-firewall-bouncer](https://github.com/crowdsecurity/cs-windows-firewall-bouncer) - Official bouncer that manages Windows Firewall rules.
 
 ### Web Servers & Proxies
@@ -78,6 +79,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Firewall Integrations
 
+- [IA-N Pare-feu](https://github.com/ElectroniSafe/ia-n-pare-feu) - Open-source firewall for small businesses with CrowdSec, Suricata and a web UI.
 - [opnsense-plugin-crowdsec](https://github.com/crowdsecurity/opnsense-plugin-crowdsec) - OPNsense plugin for CrowdSec management via the web UI (archived).
 - [pfSense-pkg-crowdsec](https://github.com/crowdsecurity/pfSense-pkg-crowdsec) - Native pfSense package with dashboard widget and firewall integration.
 
@@ -85,11 +87,13 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 - [crowdsec-web-ui](https://github.com/TheDuffman85/crowdsec-web-ui) - Responsive web interface for browsing alerts, decisions, and machine status.
 - [crowdsec_manager](https://github.com/hhftechnology/crowdsec_manager) - Full-featured management dashboard built with Go and React, with Pangolin integration.
+- [GeoMetrikks](https://github.com/GilbN/geometrikks) - Self-hosted proxy log analyzer and live map for CrowdSec decisions, alerts, and ban management.
 
 ## Blocklist & Threat Intelligence
 
 - [crowdsec-abuseipdb-blocklist](https://github.com/goremykin/crowdsec-abuseipdb-blocklist) - Imports AbuseIPDB blocklists as CrowdSec decisions.
 - [crowdsec-blocklist-import](https://github.com/wolffcatskyy/crowdsec-blocklist-import) - Imports 120k+ IPs from 36 free threat feeds into CrowdSec decisions.
+- [Krawl](https://github.com/BlessedRebuS/Krawl/tree/main/plugins/crowdsec) - Imports IPs flagged by a Krawl web honeypot as CrowdSec decisions.
 
 ## Docker Stacks & Examples
 
@@ -111,6 +115,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 - [crowdsec-sentinel-playbook](https://github.com/crowdsecurity/crowdsec-sentinel-playbook) - Microsoft Sentinel playbook for automated IP reputation enrichment.
 - [crowdsec-splunk-app](https://github.com/crowdsecurity/crowdsec-splunk-app) - Splunk app for ingesting and visualizing CrowdSec alerts and decisions.
+- [nazar](https://github.com/krugis/nazar) - Local AI analyst that triages CrowdSec alerts and applies bounded, reversible decisions.
 
 ## API Clients & SDKs
 
@@ -119,6 +124,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Developer Tools
 
+- [crowdsec-troubleshooter](https://github.com/modem7/crowdsec-troubleshooter) - Run-once, unprivileged Docker tool to diagnose CrowdSec and Traefik setups.
 - [cs-log-replay-gui](https://github.com/crowdsecurity/cs-log-replay-gui) - Desktop GUI for replaying log files through CrowdSec scenarios for testing.
 
 ## Integrations
