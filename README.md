@@ -102,6 +102,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 - [Docker-Traefik](https://github.com/SimpleHomelab/Docker-Traefik) - Production-ready media and home server stack with Traefik, CrowdSec, and OAuth2.
 - [example-docker-compose](https://github.com/crowdsecurity/example-docker-compose) - Official reference Docker Compose configurations for common setups.
 - [mediastack](https://github.com/geekau/mediastack) - Comprehensive Docker media stack with automated downloads and CrowdSec protection.
+- [NIB](https://github.com/matijazezelj/nib) - Suricata IDS stack that feeds CrowdSec for firewall bans, with Grafana alert dashboards.
 - [NPM-Crowdsec-Authentik-Stack](https://github.com/suckharder/NPM-Crowdsec-Authentik-Stack) - Nginx Proxy Manager with CrowdSec and Authentik SSO integration guide.
 - [ServerSecurityStack](https://github.com/TenovanDigital/ServerSecurityStack) - Home server security stack combining Authelia, CrowdSec, Traefik, and Portainer.
 - [Single-Stack](https://github.com/twoleftankles/Single-Stack) - All-in-one stack with Traefik, Authentik, CrowdSec, and Netbird VPN.
