@@ -80,6 +80,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Firewall Integrations
 
+- [IA-N Pare-feu](https://github.com/ElectroniSafe/ia-n-pare-feu) - Open-source firewall for small businesses with CrowdSec, Suricata and a web UI.
 - [opnsense-plugin-crowdsec](https://github.com/crowdsecurity/opnsense-plugin-crowdsec) - OPNsense plugin for CrowdSec management via the web UI (archived).
 - [pfSense-pkg-crowdsec](https://github.com/crowdsecurity/pfSense-pkg-crowdsec) - Native pfSense package with dashboard widget and firewall integration.
 
@@ -97,10 +98,12 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 
 ## Docker Stacks & Examples
 
+- [automated-crowdsec-kamal](https://github.com/muthuishere/automated-crowdsec-kamal) - Automated CrowdSec intrusion detection for Kamal-deployed production VPS, with Telegram alerts.
 - [caddy-docker-proxy-crowdsec](https://github.com/kmobs/caddy-docker-proxy-crowdsec) - Caddy reverse proxy with automatic Docker service discovery and CrowdSec.
 - [Docker-Traefik](https://github.com/SimpleHomelab/Docker-Traefik) - Production-ready media and home server stack with Traefik, CrowdSec, and OAuth2.
 - [example-docker-compose](https://github.com/crowdsecurity/example-docker-compose) - Official reference Docker Compose configurations for common setups.
 - [mediastack](https://github.com/geekau/mediastack) - Comprehensive Docker media stack with automated downloads and CrowdSec protection.
+- [NIB](https://github.com/matijazezelj/nib) - Suricata IDS stack that feeds CrowdSec for firewall bans, with Grafana alert dashboards.
 - [NPM-Crowdsec-Authentik-Stack](https://github.com/suckharder/NPM-Crowdsec-Authentik-Stack) - Nginx Proxy Manager with CrowdSec and Authentik SSO integration guide.
 - [ServerSecurityStack](https://github.com/TenovanDigital/ServerSecurityStack) - Home server security stack combining Authelia, CrowdSec, Traefik, and Portainer.
 - [Single-Stack](https://github.com/twoleftankles/Single-Stack) - All-in-one stack with Traefik, Authentik, CrowdSec, and Netbird VPN.
