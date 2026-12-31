@@ -52,6 +52,7 @@ A curated list of awesome CrowdSec resources, bouncers, integrations, and tools.
 ### Web Servers & Proxies
 
 - [caddy-crowdsec-bouncer](https://github.com/hslatman/caddy-crowdsec-bouncer) - Caddy module that blocks malicious traffic using CrowdSec decisions.
+- [Charon](https://github.com/Wikid82/Charon) - Caddy reverse proxy manager with built-in CrowdSec IDS, analytics dashboard, and WAF.
 - [crowdsec-bouncer-traefik-plugin](https://github.com/maxlerebourg/crowdsec-bouncer-traefik-plugin) - Traefik middleware plugin with IP verification and WAF support.
 - [cs-apache2-bouncer](https://github.com/crowdsecurity/cs-apache2-bouncer) - Official Apache HTTP Server bouncer using mod_lua.
 - [cs-haproxy-bouncer](https://github.com/crowdsecurity/cs-haproxy-bouncer) - Official HAProxy bouncer using the Stream Processing Offload Engine.
